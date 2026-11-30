@@ -2,7 +2,14 @@
 
 A full-stack stock trading platform clone inspired by Zerodha, built for learning. It has a landing website, a trading dashboard, and a Node.js backend with authentication.
 
-## Features
+**Live demo**
+
+- Landing page: https://stock-trading-frontend-ky9c.onrender.com
+- Dashboard: https://stock-trading-dashboard-bupf.onrender.com
+
+The backend is on a free plan, so the first request may take about a minute.
+
+## Features 
 
 - Responsive landing page (Home, Pricing, Support and Product pages)
 - Trading dashboard with watchlist, holdings, positions and orders
